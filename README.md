@@ -1,2 +1,2 @@
 # Ns-demo
-This is my fir git repository
+This is My First Git Repository
